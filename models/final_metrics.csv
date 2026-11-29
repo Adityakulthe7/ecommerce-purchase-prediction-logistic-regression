@@ -1,0 +1,6 @@
+,Train,Test
+Accuracy,0.7006,0.7035
+Precision,0.7263,0.7269
+Recall,0.8634,0.8688
+F1-score,0.7889,0.7916
+ROC-AUC,0.7321,0.7411
